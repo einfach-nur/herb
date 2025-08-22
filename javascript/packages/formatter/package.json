@@ -38,7 +38,8 @@
     "@herb-tools/config": "0.8.2",
     "@herb-tools/core": "0.8.2",
     "@herb-tools/printer": "0.8.2",
-    "@herb-tools/rewriter": "0.8.2"
+    "@herb-tools/rewriter": "0.8.2",
+    "@herb-tools/rubocop": "0.0.1"
   },
   "files": [
     "package.json",
